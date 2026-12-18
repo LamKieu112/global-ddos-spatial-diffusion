@@ -1,0 +1,20 @@
+# Python 3.10+
+# Data handling
+pandas>=2.0
+numpy>=1.24
+duckdb>=0.10
+
+# Spatial weights and networks
+geopandas>=0.14
+libpysal>=4.9
+networkx>=3.0
+
+# Statistics
+scipy>=1.10
+
+# Plotting
+matplotlib>=3.7
+seaborn>=0.12        # plot style / KDE in the figures
+
+# Data collection (Cloudflare Radar API)
+requests>=2.31
